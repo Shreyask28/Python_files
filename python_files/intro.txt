@@ -1,0 +1,1 @@
+Python uses clean indentation instead of complex brackets or semicolons, making it closely resemble everyday English and ideal for beginners.
